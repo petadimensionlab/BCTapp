@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "entries": {
+    "79a93d4a2f8f50b95f852280616242fee1855dc99a3c75211917f55e72e95fae": {
+      "last_emitted_at_ms": 1787233543168,
+      "message": "Use parallel execution for independent tasks. Use run_in_background for long operations (npm install, builds, tests)."
+    },
+    "466399dafa2d20f60587180bad0a07358eb7f2bce724df0ff682f038ad33f5ad": {
+      "last_emitted_at_ms": 1787233533550,
+      "message": "Read multiple files in parallel when possible for faster analysis."
+    },
+    "b8f1d7213163b28f1c585dad510bc387af49137b49a29624ab55643db65ef19d": {
+      "last_emitted_at_ms": 1787232263199,
+      "message": "Spawning agent: explore (inherit) | Task: Inspect current repo"
+    },
+    "0befffd6d90038c0cf39650255886a9b8932ddbe209bff44856c9fefa71900bd": {
+      "last_emitted_at_ms": 1787232211123,
+      "message": "Spawning agent: librarian (inherit) [BACKGROUND] | Task: Research React Tailwind shadcn constraints"
+    },
+    "745a500651efd45073ddfa3f36b6fc214e5a05cff326fd13d5b858192345fb49": {
+      "last_emitted_at_ms": 1787232207055,
+      "message": "Spawning agent: unknown (inherit) [BACKGROUND] | Task: Inspect reference tool behavior"
+    },
+    "459c54e5f35d6a58dcd90d2aecc21fa6d1f35d241bc5b134c506f87dc7b6d67b": {
+      "last_emitted_at_ms": 1787232186449,
+      "message": "Combine searches in parallel when investigating multiple patterns."
+    },
+    "88a233e3c11d88bc380dd792aba23bb6f1c2f28e2735fdb349e57285ca8be1ef": {
+      "last_emitted_at_ms": 1787232176265,
+      "message": "Spawning agent: unknown (inherit) [BACKGROUND] | Task: Inspect repository structure"
+    },
+    "6b7c60f0dd81c65b35a135a2272851e6f969fafb0fb91b796e62b4858e407107": {
+      "last_emitted_at_ms": 1787232171539,
+      "message": "Spawning agent: explore (inherit) [BACKGROUND] | Task: Inspect repository structure"
+    }
+  },
+  "updated_at": "2026-08-20T13:45:43.168Z"
+}

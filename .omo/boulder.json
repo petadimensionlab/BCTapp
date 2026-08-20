@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "active_work_id": "bct-tool-replica-f49db7e0",
+  "works": {
+    "bct-tool-replica-f49db7e0": {
+      "work_id": "bct-tool-replica-f49db7e0",
+      "active_plan": "/Users/petadimensionlab/workspace/HOIKORO/BCTapp/.omo/plans/bct-tool-replica.md",
+      "plan_name": "bct-tool-replica",
+      "status": "active",
+      "started_at": "2026-08-20T13:41:54.492Z",
+      "updated_at": "2026-08-20T13:41:54.492Z",
+      "session_ids": [
+        "opencode:ses_fe0afa219ffe4ipBtdJKrYfMce"
+      ],
+      "session_origins": {
+        "opencode:ses_fe0afa219ffe4ipBtdJKrYfMce": "direct"
+      },
+      "agent": "atlas",
+      "task_sessions": {}
+    }
+  },
+  "active_plan": "/Users/petadimensionlab/workspace/HOIKORO/BCTapp/.omo/plans/bct-tool-replica.md",
+  "started_at": "2026-08-20T13:41:54.492Z",
+  "status": "active",
+  "updated_at": "2026-08-20T13:41:54.492Z",
+  "session_ids": [
+    "opencode:ses_fe0afa219ffe4ipBtdJKrYfMce"
+  ],
+  "session_origins": {
+    "opencode:ses_fe0afa219ffe4ipBtdJKrYfMce": "direct"
+  },
+  "plan_name": "bct-tool-replica",
+  "task_sessions": {},
+  "agent": "atlas"
+}
